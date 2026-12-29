@@ -1,0 +1,1 @@
+window.BRAND={"slug": "vigorous-spa-dammam", "latin": "VIGOROUS", "primary": "#501127", "paper": "#fff8f3", "accent": "#b32549", "font": "Brand", "services": ["سشوار فرد", "بديكير ومناكير", "مساج", "إزالة شعر الوجه بالخيط", "مكياج", "سشوار ويفي بالفرشاة"], "name": "فيجروس سبا وصالون وجيم", "wa": "https://wa.me/966510895008"};
